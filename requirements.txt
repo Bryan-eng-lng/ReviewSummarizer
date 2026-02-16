@@ -4,6 +4,7 @@ jinja2
 python-multipart
 pandas
 torch
-transformers
+transformers==4.36.0
 sentencepiece
 gradio
+scipy
